@@ -9,7 +9,7 @@ export class SidebarComponent extends HTMLElement {
 
   async setup(shadow) {
     const fragment = await parseTemplate(import.meta.resolve("./template.html"));
-    fragment.querySelector('#'+this.active).classList.add('active');
+    fragment.querySelector('#' + this.active).classList.add('active');
     shadow.appendChild(fragment.cloneNode(true));
   }
 
