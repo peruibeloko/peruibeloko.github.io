@@ -1,4 +1,4 @@
-import { parseTemplate } from "../utils";
+import { parseTemplate } from "../utils.js";
 
 export class SidebarComponent extends HTMLElement {
   constructor() {
