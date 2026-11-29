@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://carlinhos.dev/shared/styles/gruvbox.css');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color__text: var(--fg);
+  --color__background: var(--bg_h);
+  --color__primary: var(--red);
+  --color__secondary: var(--orange);
+  --color__accent: var(--yellow);
+
+  font-synthesis: none;
+}
+
+html,
+body {
+  width: 100%;
+  font-family: 'Iosevka Charon Mono';
+  background-color: var(--color__background);
+  color: var(--color__text);
+}
+
+main {
+  width: 600px;
+  margin: 5rem auto;
+  background-color: var(--color__background);
+  color: var(--color__text);
+  display: flex;
+  gap: 2rem;
+}
+
+h1::before {
+  color: var(--color__primary);
+  content: '> ';
+}
+
+div.col {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+a {
+  color: inherit;
+}

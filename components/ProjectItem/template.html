@@ -1,0 +1,53 @@
+<template>
+  <article>
+    <h2 id="name"></h2>
+    <nav>
+      <ul>
+        <a id="repo" href="" target="_blank">source</a>
+      </ul>
+      <ul id="demoItem">
+        <a id="demo" href="" target="_blank">live demo</a>
+      </ul>
+    </nav>
+    <p id="description"></p>
+  </article>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    article {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    h2 {
+      border-left: solid 5px var(--color__primary);
+      padding-left: 1rem;
+    }
+
+    nav {
+      display: flex;
+      gap: 1rem;
+
+      ul {
+        margin: 0;
+        padding: 0;
+
+        a {
+          color: var(--color__text);
+
+          &:hover {
+            color: var(--color__primary);
+          }
+        }
+      }
+    }
+
+    p a {
+      color: inherit;
+    }
+  </style>
+</template>

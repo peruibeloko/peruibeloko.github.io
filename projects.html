@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="/assets/eu.svg" type="image/svg" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <script src="/components/register-components.js" defer type="module"></script>
+    <style>
+      #content {
+        gap: 3rem;
+      }
+    </style>
+    <title>carlinhos</title>
+  </head>
+
+  <body>
+    <main>
+      <sidebar-component></sidebar-component>
+      <div class="col" id="content">
+        <h1>projetos pessoais</h1>
+        <project-item
+          name="esse site"
+          repo="https://github.com/peruibeloko/peruibeloko.github.io"
+          description="construído com html, css e javascript artesanais, 
+          sem frameworks"
+        >
+        </project-item>
+        <project-item
+          name="time calculator"
+          repo="https://github.com/peruibeloko/time-calculator"
+          demo="https://carlinhos.dev/time-calculator"
+          description="uma calculadora que realiza operações aritméticas com
+          unidades de tempo. funciona com base em um interpretador de notação pósfixa."
+        >
+        </project-item>
+        <project-item
+          name="audiomath"
+          repo="https://github.com/peruibeloko/audiomath"
+          demo="https://carlinhos.dev/audiomath"
+          description="conversão de medidas de áudio entre frequência,
+          nota, período, comprimento de onda e contagem de samples digitais"
+        >
+        </project-item>
+        <project-item
+          name="torneio das coisas"
+          repo="https://github.com/peruibeloko/torneio"
+          demo="https://torneio.carlinhos.dev"
+          description="um jogo extremamente simples: crie uma sala,
+          dê sugestões, vote de 2 em 2 até o final."
+        >
+        </project-item>
+        <project-item
+          name="advento do código"
+          repo="https://github.com/stars/peruibeloko/lists/advent-of-code"
+          description="Meus repositórios para o
+          <a href='https://adventofcode.com' target='_blank'>Advent of Code</a>"
+        >
+        </project-item>
+        <project-item
+          name="typewriter"
+          repo="https://github.com/peruibeloko/typewriter"
+          description="um CMS minúsculo com sonhos de grandeza"
+        >
+        </project-item>
+        <project-item
+          name="keylogger"
+          repo="https://github.com/peruibeloko/keylogger"
+          demo="https://carlinhos.dev/keylogger"
+          description="visualização de eventos do teclado"
+        >
+        </project-item>
+      </div>
+    </main>
+  </body>
+</html>
